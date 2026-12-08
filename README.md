@@ -34,6 +34,7 @@ Production-ready serverless actors for mass data extraction without proxy headac
 
 * [Sovereign AI Suite](https://github.com/drain54/x402-microservice) — Multi-agent orchestration harness, telemetry watchdog, and x402 FastAPI micropayment templates.
 * [Agent Sentinel](https://github.com/drain54/agent-sentinel) — Security interceptor, command firewalls, and secret redaction for autonomous agents.
+* [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) — MIT-licensed hosted MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) for spend-capped virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 gift cards, and KYT checks with zero crypto-withdrawal endpoints.
 
 ---
 
